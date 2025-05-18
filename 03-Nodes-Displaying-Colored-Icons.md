@@ -19,3 +19,20 @@ Network Data tables:
 ![image](https://github.com/user-attachments/assets/abce83a0-0464-4723-8e72-0d93a4953843)
 
 4. If multiple colors are assigned to the same node, the first one will be used.
+
+## Can't Find Your Preferred Color?
+
+In order to select your preferred color, you can use a hex color code.
+
+1. For example, open [_colorhunt.co_](https://colorhunt.co/) and choose you color.
+
+![image](https://github.com/user-attachments/assets/ad261ad8-4c5e-4003-8a5c-f404f7f62782)
+
+2. Paste the #00FF9C code as the color value.
+
+![image](https://github.com/user-attachments/assets/ad41a512-1254-480a-a4a7-4d2872bbfccb)
+
+3. You will get the following result.
+
+![image](https://github.com/user-attachments/assets/6a4006c6-089f-4622-baa7-e090c50cf204)
+
