@@ -78,3 +78,23 @@ The TXT file will contain information about the iExcelNetwork version, the netwo
 ![image](https://github.com/user-attachments/assets/608d170d-ca47-48a7-b6ef-8d32a1274845)
 
 3. You can observe that Count column values were summed in the case of duplicated rows.
+
+# Basic Network with Link Confirmation
+
+A Basic Network has _Link is Confirmed_ column with dropdown values TRUE and FALSE.
+
+![image](https://github.com/user-attachments/assets/7820ffb4-9680-42c8-9eb3-b9a104eba1a3)
+
+1. Let's paste the same data from the Basic Network and assign values to the _Link Is Confirmed_ column.
+
+![image](https://github.com/user-attachments/assets/5e622f9e-39c9-4da7-ac82-b77e7fa7d767)
+
+2. This will generate a network where dashed links represent unconfirmed connections.
+
+![image](https://github.com/user-attachments/assets/fefe0c9f-a8e7-49b1-86cb-59dda72e2625)
+
+3. Please note that you will get error if duplicated rows has different values of _Link Is Confirmed_ column.
+
+![image](https://github.com/user-attachments/assets/f3355541-0c9c-483f-97bd-7c00d2716f84)
+
+
