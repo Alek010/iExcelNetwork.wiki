@@ -26,4 +26,44 @@ The basic table contains two columns, From and To, which represent network nodes
 
 7. By default, the file is saved in your machine's temporary folder with the name VisjsNetwork.html.
 
+## Basic Network Data Table
+To avoid manually typing the columns, you can use predefined data tables with the correct structure.
+
+1. Click on the Network Data Tables button to display a dropdown list. This list shows all available combinations of table structures that can be used to build a network.
+
+![image](https://github.com/user-attachments/assets/53321cca-7321-43e9-bf6b-2ed7e90debc3)
+
+2. Select From-To Table, and a window will pop up asking where to place the table.
+
+![image](https://github.com/user-attachments/assets/4763506f-19a3-4bbf-909e-956c027e3f86)
+
+3. Press OK and Excel table will be generated with columns From and To.
+
+![image](https://github.com/user-attachments/assets/2362291f-3e78-457c-ab28-da9f7c6f2b9c)
+
+## Output folder and generated network file name
+
+Define the location of the output folder and the HTML file name for the generated network visualization.
+
+1. Set output folder by pressing _Output Folder_ button.
+
+![image](https://github.com/user-attachments/assets/d8abefd9-c8d2-4a57-9f98-1b60457d40d6)
+
+2.Set the network HTML file name by selecting Network File Name in the Network Settings.
+
+![image](https://github.com/user-attachments/assets/6c365d12-3472-40dd-a200-059ec34d7f2f)
+
+3. If you set a new output folder and file name, the configuration will be saved, and these settings will persist the next time you open Excel.
+
+## Ensuring HTML File Data Integrity.
+
+A TXT file containing the SHA-256 hash of the HTML content will be generated alongside the HTML file to verify its integrity. This TXT file will be saved in the specified output folder and will share the same name as the HTML file.
+
+![image](https://github.com/user-attachments/assets/f446eb31-8814-481c-8184-419513bbb913)
+
+The TXT file will contain information about the iExcelNetwork version, the network file name, the SHA-256 hash, and about project.
+
+![image](https://github.com/user-attachments/assets/5fb08fa5-bd1a-4040-9351-3a271d5352ac)
+
+
 
