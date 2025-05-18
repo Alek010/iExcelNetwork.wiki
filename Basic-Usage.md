@@ -65,5 +65,16 @@ The TXT file will contain information about the iExcelNetwork version, the netwo
 
 ![image](https://github.com/user-attachments/assets/5fb08fa5-bd1a-4040-9351-3a271d5352ac)
 
+# Basic Network with Count column
 
+![image](https://github.com/user-attachments/assets/57e5cb05-bc19-49a9-9d54-9bacdcad1b8a)
 
+1. Let's paste the same data from the Basic Network and assign values to the Count column.
+
+![image](https://github.com/user-attachments/assets/22239f6d-ac57-4147-9f22-6141f9f32e15)
+
+2. This will produce the following network:
+
+![image](https://github.com/user-attachments/assets/608d170d-ca47-48a7-b6ef-8d32a1274845)
+
+3. You can observe that Count column values were summed in the case of duplicated rows.
