@@ -1,4 +1,4 @@
-It is possible to use icons as nodes representation. The icons are implemented using Vis.js and (Font Awesome)[https://fontawesome.com/]
+It is possible to use icons as nodes representation. The icons are implemented using Vis.js and [Font Awesome](https://fontawesome.com/)
 
 Network Data Tables related to icons are:
 
@@ -26,5 +26,19 @@ Network Data Tables related to icons are:
 
 ## Preferred Icon Not in List?
 
-1. Go to (Font Awesome)[https://fontawesome.com/]
+1. Go to [Font Awesome](https://fontawesome.com/)
+
+2. Let's open the Discord icon widget.
+
+![image](https://github.com/user-attachments/assets/986b7a62-5659-425b-9c1f-563db9ecb948)
+
+3. Click on **f392** (highlighted in red) to automatically copy the text to the clipboard.
+
+4. Paste it as Icon value and after edit as **\uf392**
+
+![image](https://github.com/user-attachments/assets/3c706aef-35ec-4fa3-9ac7-28b1414ff5aa)
+
+5. The following result will be generated.
+
+![image](https://github.com/user-attachments/assets/2684d594-eec6-4c1d-bd36-1a6a719f995b)
 
