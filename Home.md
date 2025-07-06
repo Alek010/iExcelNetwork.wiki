@@ -7,4 +7,6 @@ It works entirely offline and does not requiere internet and does not transmit a
 iExcelNetwork is not intended to compete with professional graph visualization or analytics software. Its primary goal is to offer a lightweight, standalone solution for MS Excel users to visualize and explore network data.
 
 # Add-In interface
-![image](https://github.com/user-attachments/assets/eda24ac2-64ee-47ab-ad58-a3460f28210c)
+
+![image](https://github.com/user-attachments/assets/e86ca6b9-7db6-47af-9f9c-83ed19dbc97f)
+
