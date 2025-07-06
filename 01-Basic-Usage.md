@@ -29,11 +29,11 @@ The basic table contains two columns, From and To, which represent network nodes
 ## Basic Network Data Table
 To avoid manually typing the columns, you can use predefined data tables with the correct structure.
 
-1. Click on the Network Data Tables button to display a dropdown list. This list shows all available combinations of table structures that can be used to build a network.
+1. Click on the Data Tables button to display a dropdown list. This list shows all available combinations of table structures that can be used to build a network.
 
-![image](https://github.com/user-attachments/assets/53321cca-7321-43e9-bf6b-2ed7e90debc3)
+![image](https://github.com/user-attachments/assets/0523d876-c948-4238-a132-e7149d5d8f3d)
 
-2. Select From-To Table, and a window will pop up asking where to place the table.
+2. Select "From-To Table," and a window will pop up asking where to place the table. Additionally, clicking the "Data Tables" button will, by default, generate the From-To Table.
 
 ![image](https://github.com/user-attachments/assets/4763506f-19a3-4bbf-909e-956c027e3f86)
 
@@ -63,13 +63,13 @@ A TXT file containing the SHA-256 hash of the HTML content will be generated alo
 
 The TXT file will contain information about the iExcelNetwork version, the network file name, the SHA-256 hash, and about project.
 
-![image](https://github.com/user-attachments/assets/5fb08fa5-bd1a-4040-9351-3a271d5352ac)
+![image](https://github.com/user-attachments/assets/035d8d69-e602-47d9-8b4c-f254d201ddca)
 
 # Basic Network with Count column
 
 ![image](https://github.com/user-attachments/assets/57e5cb05-bc19-49a9-9d54-9bacdcad1b8a)
 
-1. Let's paste the same data from the Basic Network and assign values to the Count column.
+1. Let's paste the same data from the Basic Network and assign values to the Count column. ***Count column accepts only integers!***
 
 ![image](https://github.com/user-attachments/assets/22239f6d-ac57-4147-9f22-6141f9f32e15)
 
